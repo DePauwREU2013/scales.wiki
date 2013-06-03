@@ -1,1 +1,1 @@
-Welcome to the scales wiki! At the moment, it is just a place to gather [links](Idea-Links).
+Welcome to the scales wiki! At the moment, it is just a place to gather [links](wiki/Idea-Links).
