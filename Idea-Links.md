@@ -34,3 +34,4 @@ Feel free to edit this page to add resources.
    * [Fran](http://conal.net/fran)
    * [Scala FRP](https://github.com/nafg/reactive)
    * [LINQ Rx](http://msdn.microsoft.com/en-us/data/gg577609.aspx)
+   * [Tangle](http://worrydream.com/Tangle/)
