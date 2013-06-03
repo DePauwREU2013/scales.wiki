@@ -24,3 +24,12 @@ Feel free to edit this page to add resources.
    * [Docco](http://philcali.github.com/sbt-cx-docco/src/main/scala/DoccoProject.scala.html)
    * [Literate Programming Matters](https://github.com/raganwald/homoiconic/blob/master/2012/02/Literate-Programming-Matters.md)
    * [Eclipse Intent](http://wiki.eclipse.org/Intent)
+   * [MathJax](http://www.mathjax.org/) -- for formatting math in a browser
+* Graphics
+   * [Tie](http://tie-illustrates.everything.cloudbees.net/)
+   * [ChalkBoard](http://www.ittc.ku.edu/csdl/fpg/Tools/ChalkBoard)
+   * [Diagrams](http://projects.haskell.org/diagrams/)
+* Reactive Programming
+   * [Fran](http://conal.net/fran)
+   * [Scala FRP](https://github.com/nafg/reactive)
+   * [LINQ Rx](http://msdn.microsoft.com/en-us/data/gg577609.aspx)
