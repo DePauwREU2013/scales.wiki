@@ -14,6 +14,7 @@ Feel free to edit this page to add resources.
    * [Pivotal](http://www.cs.kent.ac.uk/projects/pivotal/)
    * [Scalalab](http://code.google.com/p/scalalab/)
    * [TryScala](http://www.tryscala.com/) and [Simply Scala](http://www.simplyscala.com/)
+   * [Scalatron](http://scalatron.github.io/)
    * [JavaWIDE](http://sandbox.javawide.org/index.php/Main_Page)
    * [CodingBat](http://codingbat.com/)
    * [Pamflet](http://pamflet.databinder.net/Pamflet.html)
