@@ -1,3 +1,5 @@
+Feel free to edit this page to add resources.
+
 * [Escalator](http://scales.csc.depauw.edu/)
 * [Scales](http://twiki.csc.depauw.edu/projects/scales)
 * Other Systems:
@@ -12,3 +14,13 @@
    * [Pivotal](http://www.cs.kent.ac.uk/projects/pivotal/)
    * [Scalalab](http://code.google.com/p/scalalab/)
    * [TryScala](http://www.tryscala.com/) and [Simply Scala](http://www.simplyscala.com/)
+   * [JavaWIDE](http://sandbox.javawide.org/index.php/Main_Page)
+   * [CodingBat](http://codingbat.com/)
+   * [Pamflet](http://pamflet.databinder.net/Pamflet.html)
+   * Live Coding: [Bret Victor talk](http://vimeo.com/36579366), [HTMLiveCode](http://htmlivecode.com/canvas-animation-playground/)
+   * [Light Table](http://www.chris-granger.com/lighttable/)
+* Literate Programming
+   * [Marginalia](http://fogus.me/fun/marginalia/)
+   * [Docco](http://philcali.github.com/sbt-cx-docco/src/main/scala/DoccoProject.scala.html)
+   * [Literate Programming Matters](https://github.com/raganwald/homoiconic/blob/master/2012/02/Literate-Programming-Matters.md)
+   * [Eclipse Intent](http://wiki.eclipse.org/Intent)
