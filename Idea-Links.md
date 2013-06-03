@@ -9,7 +9,7 @@ Feel free to edit this page to add resources.
    * [Racket](http://racket-lang.org/)
    * [Field](http://openendedgroup.com/field)
    * [BlueJ](http://bluej.org/)
-   * [Scratch](http://scratch.mit.edu/), also [Snap!](http://byob.berkeley.edu/)
+   * [Scratch](http://scratch.mit.edu/), also [Snap!](http://byob.berkeley.edu/) and [Blockly](https://code.google.com/p/blockly/)
    * [Vital](http://www.cs.kent.ac.uk/projects/vital/)
    * [Pivotal](http://www.cs.kent.ac.uk/projects/pivotal/)
    * [Scalalab](http://code.google.com/p/scalalab/)
