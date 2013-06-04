@@ -30,6 +30,7 @@ Feel free to edit this page to add resources.
    * [Tie](http://tie-illustrates.everything.cloudbees.net/)
    * [ChalkBoard](http://www.ittc.ku.edu/csdl/fpg/Tools/ChalkBoard)
    * [Diagrams](http://projects.haskell.org/diagrams/)
+   * [Piccolo](http://www.piccolo2d.org/index.html)
 * Reactive Programming
    * [Fran](http://conal.net/fran)
    * [Scala FRP](https://github.com/nafg/reactive)
