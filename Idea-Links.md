@@ -33,5 +33,9 @@ Feel free to edit this page to add resources.
 * Reactive Programming
    * [Fran](http://conal.net/fran)
    * [Scala FRP](https://github.com/nafg/reactive)
+   * [Scala Rx](https://github.com/lihaoyi/scala.rx)
    * [LINQ Rx](http://msdn.microsoft.com/en-us/data/gg577609.aspx)
    * [Tangle](http://worrydream.com/Tangle/)
+* Music
+   * [JMusic](http://explodingart.com/jmusic/)
+   * [Haskore](http://www.haskell.org/haskellwiki/Haskore)
