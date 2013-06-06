@@ -20,6 +20,7 @@ Feel free to edit this page to add resources.
    * [Pamflet](http://pamflet.databinder.net/Pamflet.html)
    * Live Coding: [Bret Victor talk](http://vimeo.com/36579366), [HTMLiveCode](http://htmlivecode.com/canvas-animation-playground/)
    * [Light Table](http://www.chris-granger.com/lighttable/)
+   * [Codio](https://codio.com/) -- also includes an annotation system
 * Literate Programming
    * [Marginalia](http://fogus.me/fun/marginalia/)
    * [Docco](http://philcali.github.com/sbt-cx-docco/src/main/scala/DoccoProject.scala.html)
