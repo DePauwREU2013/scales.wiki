@@ -37,6 +37,7 @@ Feel free to edit this page to add resources.
    * [Scala Rx](https://github.com/lihaoyi/scala.rx)
    * [LINQ Rx](http://msdn.microsoft.com/en-us/data/gg577609.aspx)
    * [Tangle](http://worrydream.com/Tangle/)
+   * [Bacon.js](https://github.com/raimohanska/bacon.js) ([Intro Slideshow](http://raimohanska.github.io/bacon.js-slides/index.html))
 * Music
    * [JMusic](http://explodingart.com/jmusic/)
    * [Haskore](http://www.haskell.org/haskellwiki/Haskore)
