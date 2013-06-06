@@ -31,6 +31,8 @@ Feel free to edit this page to add resources.
    * [ChalkBoard](http://www.ittc.ku.edu/csdl/fpg/Tools/ChalkBoard)
    * [Diagrams](http://projects.haskell.org/diagrams/)
    * [Piccolo](http://www.piccolo2d.org/index.html)
+   * [xy-pic](http://www.tug.org/applications/Xy-pic/)
+   * [TikZ and PGF](http://www.texample.net/tikz/)
 * Reactive Programming
    * [Fran](http://conal.net/fran)
    * [Scala FRP](https://github.com/nafg/reactive)
