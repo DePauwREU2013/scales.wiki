@@ -1,0 +1,9 @@
++ [Java Tutorial: **Sound**](http://docs.oracle.com/javase/tutorial/sound/index.html)
++ [Gervill Midi2WavRender Demo Source](https://java.net/projects/gervill/sources/svn/content/trunk/src.demos/Midi2WavRender.java?rev=290)
++ [Java MIDI FAQ (oldish)](http://jsresources.org/faq_midi.html)
+
+API's
+=====
++ [javax.sound.midi](http://docs.oracle.com/javase/7/docs/api/index.html?javax/sound/midi/package-summary.html)
++ [javax.sound.sampled](http://docs.oracle.com/javase/7/docs/api/index.html?javax/sound/sampled/package-summary.html)
++ [com.sun.media.sound (Gervill)](https://gervill.java.net/javadoc/index.html)
