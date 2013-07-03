@@ -2,7 +2,7 @@
 + [Gervill Midi2WavRender Demo Source](https://java.net/projects/gervill/sources/svn/content/trunk/src.demos/Midi2WavRender.java?rev=290)
 + [Java MIDI FAQ (oldish)](http://jsresources.org/faq_midi.html)
 + [Sampled Instrument Demo Gist](https://gist.github.com/mfansler/5904041)
-
++ [MIDI Standard Instrument Numbers](http://www.midi.org/techspecs/gm1sound.php)
 API's
 =====
 + [javax.sound.midi](http://docs.oracle.com/javase/7/docs/api/index.html?javax/sound/midi/package-summary.html)
