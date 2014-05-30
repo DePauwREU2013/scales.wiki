@@ -69,3 +69,6 @@ Additional links:
 * [Java Visualize](https://github.com/daveagp/java_visualize) and [Websheets](https://github.com/daveagp/websheets)
 * [RxJava/Scala](https://github.com/Netflix/RxJava)
 * [Scala - The Simple Parts](https://www.youtube.com/watch?v=ecekSCX3B4Q) and [slides](http://www.slideshare.net/Odersky/scala-the-simple-parts)
+
+Useful tools for browser-based editing:
+* [ACE - Advanced Code Editor](http://ace.c9.io/#nav=about) -- Syntax highlighting, auto-indent, code folding, multiple cursors, regexp searching, etc.
