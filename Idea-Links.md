@@ -45,7 +45,7 @@ Feel free to edit this page to add resources.
    * [JMusic](http://explodingart.com/jmusic/)
    * [Haskore](http://www.haskell.org/haskellwiki/Haskore)
 
-== 2014 ==
+## 2014
 
 The exact direction for this summer is up in the air. Here are some interesting things to look at:
 * [Scala.js](http://www.scala-js-fiddle.com/) and [a presentation](http://vimeo.com/87845442)
