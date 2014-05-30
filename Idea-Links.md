@@ -60,6 +60,7 @@ Here are a few more links I've gathered to systems that might be of interest (I'
 * [TeX editor](https://github.com/zohooo/jaxedit)
 
 Additional links:
+* [Khan Academy code editor](https://www.khanacademy.org/computing/cs/programming) -- based on [Processing.js](http://processingjs.org/)
 * [Typesafe Activator](https://typesafe.com/activator)
 * [HackerRank](http://www.hackerrank.com/)
 * [ScalaCollider](https://github.com/Sciss/ScalaCollider)
