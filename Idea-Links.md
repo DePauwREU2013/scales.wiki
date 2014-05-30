@@ -72,3 +72,4 @@ Additional links:
 
 Useful tools for browser-based editing:
 * [ACE - Advanced Code Editor](http://ace.c9.io/#nav=about) -- Syntax highlighting, auto-indent, code folding, multiple cursors, regexp searching, etc.
+* [PEG.js - Parser Expression Grammar for JavaScript](http://pegjs.majda.cz) -- Lexical analysis and parsing combined in one deterministic grammar. Capable of some pretty dynamic behavior.
