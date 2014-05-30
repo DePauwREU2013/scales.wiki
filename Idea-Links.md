@@ -44,3 +44,25 @@ Feel free to edit this page to add resources.
 * Music
    * [JMusic](http://explodingart.com/jmusic/)
    * [Haskore](http://www.haskell.org/haskellwiki/Haskore)
+
+== 2014 ==
+
+The exact direction for this summer is up in the air. Here are some interesting things to look at:
+* [Scala.js](http://www.scala-js-fiddle.com/) and [a presentation](http://vimeo.com/87845442)
+* [Roy](http://roy.brianmckenna.org/)
+* [Grace](http://gracelang.org/applications/main/)
+* [Bret Victor](http://worrydream.com/) (there's a lot of stuff here, and I don't agree with all of it, but it's always interesting)
+* [Doppio](http://doppiojvm.org/)
+
+Here are a few more links I've gathered to systems that might be of interest (I'm thinking in the direction of a web-based programming environment, with nice integration of graphics and documentation, in case you can't tell):
+* Python-related: [PyThy](https://github.com/web-cat/pythy) and [IPython Notebook](http://ipython.org/notebook.html)
+* [Diagrams](http://projects.haskell.org/diagrams/gallery.html)
+* [TeX editor](https://github.com/zohooo/jaxedit)
+
+Additional links:
+* [Typesafe Activator](https://typesafe.com/activator)
+* [HackerRank](http://www.hackerrank.com/)
+* [ScalaCollider](https://github.com/Sciss/ScalaCollider)
+* [Marmoset](http://marmoset.cs.umd.edu/index.shtml)
+* [Scala-IDE Worksheets](https://github.com/scala-ide/scala-worksheet/wiki/Getting-Started)
+* [Java Visualize](https://github.com/daveagp/java_visualize) and [Websheets](https://github.com/daveagp/websheets)
