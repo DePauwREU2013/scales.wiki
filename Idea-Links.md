@@ -55,7 +55,7 @@ The exact direction for this summer is up in the air. Here are some interesting 
 * [Doppio](http://doppiojvm.org/)
 
 Here are a few more links I've gathered to systems that might be of interest (I'm thinking in the direction of a web-based programming environment, with nice integration of graphics and documentation, in case you can't tell):
-* Python-related: [PyThy](https://github.com/web-cat/pythy) and [IPython Notebook](http://ipython.org/notebook.html)
+* Python-related: [Pythy](https://github.com/web-cat/pythy) and [IPython Notebook](http://ipython.org/notebook.html)
 * [Diagrams](http://projects.haskell.org/diagrams/gallery.html)
 * [TeX editor](https://github.com/zohooo/jaxedit)
 
