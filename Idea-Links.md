@@ -71,6 +71,7 @@ Additional links:
 * [Scala - The Simple Parts](https://www.youtube.com/watch?v=ecekSCX3B4Q) and [slides](http://www.slideshare.net/Odersky/scala-the-simple-parts)
 * [Scala School at Twitter](http://twitter.github.io/scala_school/)
 * [SBT Remote Control](https://github.com/sbt/sbt-remote-control)
+* [Elm Language](http://elm-lang.org/) -- functional, reactive programming, compiles to JS
 
 Useful tools for browser-based editing:
 * [ACE - Advanced Code Editor](http://ace.c9.io/#nav=about) -- Syntax highlighting, auto-indent, code folding, multiple cursors, regexp searching, etc.
