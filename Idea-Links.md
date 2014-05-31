@@ -71,6 +71,7 @@ Additional links:
 * [Scala - The Simple Parts](https://www.youtube.com/watch?v=ecekSCX3B4Q) and [slides](http://www.slideshare.net/Odersky/scala-the-simple-parts)
 * [Scala School at Twitter](http://twitter.github.io/scala_school/)
 * [SBT Remote Control](https://github.com/sbt/sbt-remote-control)
+* [Scala.js Fiddle](http://www.scala-js-fiddle.com/)
 * [Elm Language](http://elm-lang.org/) -- functional, reactive programming, compiles to JS
 
 Useful tools for browser-based editing:
