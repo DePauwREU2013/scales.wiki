@@ -73,6 +73,8 @@ Additional links:
 * [SBT Remote Control](https://github.com/sbt/sbt-remote-control)
 * [Scala.js Fiddle](http://www.scala-js-fiddle.com/) -- um, **this** would be our starting point...
 * [Elm Language](http://elm-lang.org/) -- functional, reactive programming, compiles to JS
+* [SMLtoJs](https://smlserver.org/ide/)
+* [WeScheme](http://www.wescheme.org/)
 
 Useful tools for browser-based editing:
 * [ACE - Advanced Code Editor](http://ace.c9.io/#nav=about) -- Syntax highlighting, auto-indent, code folding, multiple cursors, regexp searching, etc.
