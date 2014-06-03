@@ -76,7 +76,7 @@ Additional links:
 * [SMLtoJs](https://smlserver.org/ide/)
 * [WeScheme](http://www.wescheme.org/)
 * [JScala](https://github.com/nau/jscala)
-* * [Scala.js vs JScala](http://www.sebnozzi.com/84/scala-to-javascript-comparison/)
+  * [Scala.js vs JScala](http://www.sebnozzi.com/84/scala-to-javascript-comparison/)
 
 Useful tools for browser-based editing:
 * [ACE - Advanced Code Editor](http://ace.c9.io/#nav=about) -- Syntax highlighting, auto-indent, code folding, multiple cursors, regexp searching, etc.
