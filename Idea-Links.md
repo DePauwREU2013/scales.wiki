@@ -83,5 +83,6 @@ Additional links:
 
 Useful tools for browser-based editing:
 * [ACE - Advanced Code Editor](http://ace.c9.io/#nav=about) -- Syntax highlighting, auto-indent, code folding, multiple cursors, regexp searching, etc.
+  * [ACE + jQueryUI](http://jsfiddle.net/VEfyU/2/) -- An example of combining ACE with jQueryUI for tabbed editors. 
 * [PEG.js - Parser Expression Grammar for JavaScript](http://pegjs.majda.cz) -- Lexical analysis and parsing combined in one deterministic grammar. Capable of some pretty dynamic behavior.
 * [Papa Carlo incremental parser](https://github.com/Eliah-Lakhin/papa-carlo)
