@@ -88,5 +88,6 @@ Useful tools for browser-based editing:
 * [Papa Carlo incremental parser](https://github.com/Eliah-Lakhin/papa-carlo)
 
 Helpful for Our Own IDE
-* [Accordion Style Ace Editors](http://jsfiddle.net/ZJpG8/9/) -- Multiple Ace editors (code on JSFiddle)
+* [Accordion Style Ace Editors](http://jsfiddle.net/igos/qLAvN/) -- Multiple Ace editors (code on JSFiddle)
 * [JQuery UI Resizable Demo](http://jqueryui.com/resizable/#default) 
+* [Tabbed Ace Editors](http://jsfiddle.net/VEfyU/2/) -- Open a new editor in tab
