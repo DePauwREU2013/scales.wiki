@@ -86,3 +86,7 @@ Useful tools for browser-based editing:
   * [ACE + jQueryUI](http://jsfiddle.net/VEfyU/2/) -- An example of combining ACE with jQueryUI for tabbed editors. 
 * [PEG.js - Parser Expression Grammar for JavaScript](http://pegjs.majda.cz) -- Lexical analysis and parsing combined in one deterministic grammar. Capable of some pretty dynamic behavior.
 * [Papa Carlo incremental parser](https://github.com/Eliah-Lakhin/papa-carlo)
+
+Helpful for Our Own IDE
+* [Accordion Style Ace Editors](http://jsfiddle.net/ZJpG8/9/) -- Multiple Ace editors (code on JSFiddle)
+* [JQuery UI Resizable Demo](http://jqueryui.com/resizable/#default) 
