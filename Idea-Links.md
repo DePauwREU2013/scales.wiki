@@ -91,3 +91,6 @@ Helpful for Our Own IDE
 * [Accordion Style Ace Editors](http://jsfiddle.net/igos/qLAvN/) -- Multiple Ace editors (code on JSFiddle)
 * [JQuery UI Resizable Demo](http://jqueryui.com/resizable/#default) 
 * [Tabbed Ace Editors](http://jsfiddle.net/VEfyU/2/) -- Open a new editor in tab
+
+Syntax Validation
+* [Ace's Syntax Checker](https://github.com/ajaxorg/ace/wiki/Syntax-validation) -- Describes Ace's built-in syntax validation (for JavaScript, JSON, few others). Also summarizes how to extend it for a new language.
