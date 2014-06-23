@@ -94,3 +94,4 @@ Helpful for Our Own IDE
 
 Syntax Validation
 * [Ace's Syntax Checker](https://github.com/ajaxorg/ace/wiki/Syntax-validation) -- Describes Ace's built-in syntax validation (for JavaScript, JSON, few others). Also summarizes how to extend it for a new language.
+* [Accord Scala Validation] (https://github.com/wix/accord) -- Summary from the link: "Accord is a validation library written in and for Scala." This might be something to look at.
