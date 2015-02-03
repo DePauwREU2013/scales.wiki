@@ -81,6 +81,11 @@ Additional links:
 * [Scala Notebook (extended)](http://technically.us/sketchbook)
 * [Music Suite](http://music-suite.github.io/docs/ref/)
 * [SECO](http://kobrix.com/seco.jsp)
+* [Scala Kata](https://github.com/MasseGuillaume/ScalaKata)
+* [Tut](https://github.com/tpolecat/tut)
+* [Scala Notebook (another)](https://github.com/Bridgewater/scala-notebook)
+* [Spark Notebook](https://github.com/andypetrella/spark-notebook)
+* [Zeppelin](http://zeppelin-project.org/)
 
 Useful tools for browser-based editing:
 * [ACE - Advanced Code Editor](http://ace.c9.io/#nav=about) -- Syntax highlighting, auto-indent, code folding, multiple cursors, regexp searching, etc.
