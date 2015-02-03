@@ -86,6 +86,7 @@ Additional links:
 * [Scala Notebook (another)](https://github.com/Bridgewater/scala-notebook)
 * [Spark Notebook](https://github.com/andypetrella/spark-notebook)
 * [Zeppelin](http://zeppelin-project.org/)
+* [Hands-On Scala.js](http://lihaoyi.github.io/hands-on-scala-js/)
 
 Useful tools for browser-based editing:
 * [ACE - Advanced Code Editor](http://ace.c9.io/#nav=about) -- Syntax highlighting, auto-indent, code folding, multiple cursors, regexp searching, etc.
